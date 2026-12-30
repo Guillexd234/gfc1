@@ -12,13 +12,16 @@ Queda un icono en el escritorio y otro en el menú Inicio. No pide permisos de a
 
 ### Sin instalar
 
-Si tu PC no te deja abrir el instalador, descarga [**GFC1.zip**](https://github.com/Guillexd234/gfc1/raw/main/GFC1.zip) (233 MB), haz clic derecho sobre él, **Extraer todo**, y abre **GFC 1.exe** dentro de la carpeta.
+Si tu PC no te deja abrir el instalador, descarga [**GFC1.zip**](https://github.com/Guillexd234/gfc1/raw/main/GFC1.zip) (240 MB), haz clic derecho sobre él, **Extraer todo**, y abre **GFC 1.exe** dentro de la carpeta.
 
-## Novedades de la versión 35
+## Novedades de la versión 37
 
-- Sumisiones sin flechas: aprietan solas y después eliges seguir, pasar a otra, mejorar la posición o soltar. Si te la hacen a ti, mantén R2 y el joystick derecho hacia arriba.
-- Entrar con Discord desde **Configuración → Usuario**.
-- Sonido nuevo al activar el estado de flow.
+- Todos los golpes se mueven con el cuerpo entero: pasos, cadera, pecho y cabeza. El que los recibe reacciona según dónde y cómo le entran.
+- Spinning backfist con la mano de atrás: primero cambia la guardia y luego gira.
+- Cámara más lejos y con la distancia ajustable en **Configuración → Retransmisión**.
+- Online con la misma pantalla que «Pelear ahora»: partida rápida (también con todos los eventos) e invitar a una amistad.
+- Repeticiones de cine también en el online.
+- Entrar con Discord con un solo botón, en **Configuración → Usuario**.
 
 ## Jugar online
 
