@@ -14,6 +14,12 @@ Queda un icono en el escritorio y otro en el menú Inicio. No pide permisos de a
 
 Si tu PC no te deja abrir el instalador, descarga [**GFC1.zip**](https://github.com/Guillexd234/gfc1/raw/main/GFC1.zip) (233 MB), haz clic derecho sobre él, **Extraer todo**, y abre **GFC 1.exe** dentro de la carpeta.
 
+## Novedades de la versión 35
+
+- Sumisiones sin flechas: aprietan solas y después eliges seguir, pasar a otra, mejorar la posición o soltar. Si te la hacen a ti, mantén R2 y el joystick derecho hacia arriba.
+- Entrar con Discord desde **Configuración → Usuario**.
+- Sonido nuevo al activar el estado de flow.
+
 ## Jugar online
 
 Los dos con la misma versión instalada. En **Online** puedes buscar un combate rápido, jugar el clasificatorio, invitar a un amigo por su nombre y su número, o crear una sala y pasarle el código.
